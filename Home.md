@@ -7,5 +7,5 @@ The purpose of these wiki pages is to collect and share all useful technical inf
 
 | [Start](https://github.com/ad0409/open-laboratory-environment/wiki/Start) | [Software](https://github.com/ad0409/open-laboratory-environment/wiki/Software-Setup)    | [Hardware](https://github.com/ad0409/open-laboratory-environment/wiki/Hardware-Setup)    |
 | ----------- | ----------- | ----------- |
-| ![](https://github.com/ad0409/open-laboratory-environment/blob/main/images/flag.png) | ![](https://github.com/ad0409/open-laboratory-environment/blob/main/images/cogwheel.png) | ![](https://github.com/ad0409/open-laboratory-environment/blob/main/images/wrench.png)            |
+| [![](https://github.com/ad0409/open-laboratory-environment/blob/main/images/flag.png)](https://github.com/ad0409/open-laboratory-environment/wiki/Start) | [![](https://github.com/ad0409/open-laboratory-environment/blob/main/images/cogwheel.png)](https://github.com/ad0409/open-laboratory-environment/wiki/Software-Setup) | [![](https://github.com/ad0409/open-laboratory-environment/blob/main/images/wrench.png)](https://github.com/ad0409/open-laboratory-environment/wiki/Hardware-Setup)            |
 
