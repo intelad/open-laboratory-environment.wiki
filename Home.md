@@ -1,3 +1,3 @@
-### Welcome to the ultimaker wiki!
+### Welcome to the _OLE_ wiki!
 
 Here you'll find detailed documentation about the project.
