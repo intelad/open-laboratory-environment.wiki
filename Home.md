@@ -1,3 +1,11 @@
-# Welcome to the OLE wiki!
+# Welcome to the **_OLE_** wiki!
 
-Here you'll find detailed documentation about the project.
+
+The purpose of these wiki pages is to collect and share all useful technical information related to **_OLE_** hardware, software and usage. Feel free to contribute content and corrections which may be useful to others!
+
+***
+
+| Start/Setup | Software    | Hardware    |
+| ----------- | ----------- | ----------- |
+|             |             |             |
+
