@@ -15,3 +15,13 @@ The computer has to meet some requirements. These are requirements such as being
 ## General Setup
 
 Place the computer in a suitable location. If you're working with a SBC, consider using a protective case. Attach all required peripheral devices, and link the computer to the printer via USB.
+
+# Working Proved Hardware
+
+For the first working prototype, following hardware was used:
+- Ultimaker 2 Extended 3D printer as traversing system
+- Up squared maker board as computer
+
+
+![](https://github.com/ad0409/open-laboratory-environment/blob/feature-branch/images/ultimaker.jpg) 
+![](https://github.com/ad0409/open-laboratory-environment/blob/feature-branch/images/up2_512.jpg) 
