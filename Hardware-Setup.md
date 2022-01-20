@@ -4,7 +4,7 @@ The 3D printer represents the basis of the traversing system. The idea is to tak
 
 ## General Setup
 
-- Depending on which 3D printer you use, please follow the setup instructions for your printer given by the respective vendor. Often these instructions can be found within the product manual.
+- Depending on which 3D printer you use, please follow the setup instructions for your printer given by the respective vendor. Often these instructions can be found within the product manual. For example, look up [this manual](https://support.ultimaker.com/hc/en-us/articles/360011987819-The-Ultimaker-2-Extended-user-manual) to set up the Ultimaker 2 Extended.
 
 - Supply the printer mainboard with power and connect it to the computer.
 
