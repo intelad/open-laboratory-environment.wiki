@@ -1,13 +1,9 @@
-Here you find information about the Setup for the project. Used Hard- and Software is listed below. For detailed implementation info have a look at (link1) and (link2).
-# Basic requirements
-## Hardware used
-* [Up squared maker Board](https://up-board.org/upsquared/specifications/)
-* [Ultimaker 2 Extended 3d printer](https://ultimaker.com/) 
+If you follow the subsequent manuals step by step, you will set the OLE software and hardware to a working level. As long as the basic requirements are met (software runs reliably on the operating system and peripherals are connectable), any similar hardware can be used!
 
-## Software used
-* [Latest Ubuntu Desktop](https://ubuntu.com/download/desktop)
-* [Python programming language](https://www.python.org/)
-  * Several libraries
-* [Robot operation system (ROS)](https://www.ros.org/)
+
+To get detailed instructions depending software click [here](https://github.com/ad0409/open-laboratory-environment/wiki/Software-Setup).
+
+To get detailed instructions depending hardware click [here](https://github.com/ad0409/open-laboratory-environment/wiki/Hardware-Setup).
+
 
 
